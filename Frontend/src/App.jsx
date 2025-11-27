@@ -690,12 +690,12 @@ const App = () => {
                 <h3 className="text-lg font-semibold text-gray-900 mb-4">❗Pending Attempts ({currentJob.failed.length})</h3>
                 <div className="space-y-2 max-h-60 overflow-y-auto">
                   {currentJob.failed.map((failedItem) => (
-                    <div key={failedItem.roll} className="flex justify-between items-center p-3 bg-red-50 rounded border border-red-200">
+                    <div key={failedItem.roll} className="flex justify-between items-center p-3 bg-yellow-50 rounded border border-yellow-200">
                       <div>
-                        <span className="font-medium text-red-800">{failedItem.roll}</span>
-                        <div className="text-xs text-red-600 truncate">{failedItem.lastErr}</div>
+                        <span className="font-medium text-shadow-yellow-500">{failedItem.roll}</span>
+                        <div className="text-xs text-yellow-500 ">{failedItem.lastErr}</div>
                       </div>
-                      <span className="text-sm text-red-600 bg-red-100 px-2 py-1 rounded">
+                      <span className="text-sm text-yellow-500 bg-red-100 px-2 py-1 rounded">
                         {failedItem.attempts} attempts
                       </span>
                     </div>
