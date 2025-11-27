@@ -427,7 +427,7 @@ const App = () => {
               </div>
               <div>
                 <h1 className="text-xl font-bold text-gray-900">BPUT Results Harvester</h1>
-                <p className="text-sm text-gray-600">Fetching rolls 2301230010 to 2301230141</p>
+                
               </div>
             </div>
           </div>
@@ -445,7 +445,7 @@ const App = () => {
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`flex-shrink-0 px-4 py-3 font-medium text-sm border-b-2 transition-colors ${
+              className={`shrink-0 pl-4 px-4 py-3 font-medium text-sm border-b-2 transition-colors ${
                 activeTab === tab.id
                   ? 'border-blue-500 text-blue-600 bg-blue-50'
                   : 'border-transparent text-gray-600 hover:text-gray-900'
@@ -684,10 +684,10 @@ const App = () => {
               </div>
             )}
 
-            {/* Failed Rolls */}
+            {/* Pending Rolls */}
             {currentJob.failed && currentJob.failed.length > 0 && (
               <div className="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
-                <h3 className="text-lg font-semibold text-gray-900 mb-4">❌ Failed Attempts ({currentJob.failed.length})</h3>
+                <h3 className="text-lg font-semibold text-gray-900 mb-4">❗Pending Attempts ({currentJob.failed.length})</h3>
                 <div className="space-y-2 max-h-60 overflow-y-auto">
                   {currentJob.failed.map((failedItem) => (
                     <div key={failedItem.roll} className="flex justify-between items-center p-3 bg-red-50 rounded border border-red-200">
